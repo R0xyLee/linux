@@ -8,6 +8,13 @@
 # command after changing this file, to see if there are
 # any tracked files which get ignored after the change.
 #
+# Case-insensitive searches also match *.S against *.s. Keep ARM64 and
+# EFI stub sources visible before excluding generated assembly below.
+*.s
+!**/arm64/**/*.S
+!/drivers/firmware/efi/libstub/*.S
+
+#
 # Normal rules (sorted alphabetically)
 #
 .*
@@ -48,7 +55,6 @@
 *.rmeta
 *.rpm
 *.rsi
-*.s
 *.so
 *.so.dbg
 *.spdx.json
@@ -197,3 +203,5 @@ sphinx_*/
 
 # bc language scripts (not LLVM bitcode)
 !kernel/time/timeconst.bc
+
+!.vscode/
