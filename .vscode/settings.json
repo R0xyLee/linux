@@ -82,12 +82,13 @@
 
 		// Generated kernel build files
 		"**/*.{dtb,dtbo,dtb.S,dtbo.S}": true,
-		"**/{Module.symvers,modules.builtin.modinfo}": true,
+		"**/{Module.symvers,modules.builtin.modinfo,.tmp_vmlinux*,.checked-atomic-*.h}": true,
 		"{vmlinux,vmlinux.a,vmlinux.o,vmlinux.unstripped,System.map}": true,
 
-		// Keep the ARM and ARM64 architecture trees.
+		// Keep the ARM64 architecture tree.
 		"arch/alpha": true,
 		"arch/arc": true,
+		"arch/arm": true,
 		"arch/csky": true,
 		"arch/hexagon": true,
 		"arch/loongarch": true,
@@ -256,7 +257,11 @@
 		"include/dt-bindings/power/fsl,imx93-power.h": true,
 		"include/soc/fsl/{bman.h,cpm.h,dpaa2-*.h,qe,qman.h}": true,
 		"sound/soc/mxs": true,
-		"sound/soc/sof/imx/imx9.c": true
+		"sound/soc/sof/imx/imx9.c": true,
+
+		"tools": true,
+		"scripts": true,
+		"samples": true
 	},
 
 	"search.exclude": {
@@ -283,12 +288,13 @@
 
 		// Generated kernel build files
 		"**/*.{dtb,dtbo,dtb.S,dtbo.S}": true,
-		"**/{Module.symvers,modules.builtin.modinfo}": true,
+		"**/{Module.symvers,modules.builtin.modinfo,.tmp_vmlinux*,.checked-atomic-*.h}": true,
 		"{vmlinux,vmlinux.a,vmlinux.o,vmlinux.unstripped,System.map}": true,
 
-		// Keep the ARM and ARM64 architecture trees.
+		// Keep the ARM64 architecture tree.
 		"arch/alpha": true,
 		"arch/arc": true,
+		"arch/arm": true,
 		"arch/csky": true,
 		"arch/hexagon": true,
 		"arch/loongarch": true,
@@ -457,6 +463,10 @@
 		"include/dt-bindings/power/fsl,imx93-power.h": true,
 		"include/soc/fsl/{bman.h,cpm.h,dpaa2-*.h,qe,qman.h}": true,
 		"sound/soc/mxs": true,
-		"sound/soc/sof/imx/imx9.c": true
+		"sound/soc/sof/imx/imx9.c": true,
+
+		"tools": true,
+		"scripts": true,
+		"samples": true
 	}
 }
