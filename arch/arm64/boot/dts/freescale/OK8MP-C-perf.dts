@@ -1,0 +1,28 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+
+#include "OK8MP-C.dts"
+
+/* The CPU profiling image does not use the multimedia accelerators. */
+&dewarp {
+	status = "disabled";
+};
+
+&gpu2d {
+	status = "disabled";
+};
+
+&gpu3d {
+	status = "disabled";
+};
+
+&npu {
+	status = "disabled";
+};
+
+&vpu_g1 {
+	status = "disabled";
+};
+
+&vpu_g2 {
+	status = "disabled";
+};
