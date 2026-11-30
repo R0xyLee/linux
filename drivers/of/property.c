@@ -1219,6 +1219,10 @@ static void of_link_to_phandle(struct device_node *con_np,
 {
 	struct device_node *tmp_np __free(device_node) = of_node_get(sup_np);
 
+	/* A self-reference cannot make the device wait for another driver. */
+	if (con_np == sup_np)
+		return;
+
 	/* Check that sup_np and its ancestors are available. */
 	while (tmp_np) {
 		if (of_fwnode_handle(tmp_np)->dev)
