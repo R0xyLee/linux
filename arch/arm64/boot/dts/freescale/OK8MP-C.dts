@@ -105,6 +105,28 @@
 	status = "disabled";
 };
 
+/* CoreSight parses output ports at probe time. */
+&{/funnel} {
+	post-init-providers = <&etm0>, <&etm1>, <&etm2>, <&etm3>;
+};
+
+&{/soc@0/funnel@28c03000} {
+	post-init-providers = <&{/funnel}>;
+};
+
+&{/soc@0/etf@28c04000} {
+	post-init-providers = <&{/soc@0/funnel@28c03000}>;
+};
+
+&{/soc@0/etr@28c06000} {
+	post-init-providers = <&{/soc@0/etf@28c04000}>;
+};
+
+&soc {
+	/* SoC identification reads the eFuse without waiting for its NVMEM driver. */
+	post-init-providers = <&imx8mp_uid>;
+};
+
 &eqos {
 	pinctrl-names = "default";
 	pinctrl-0 = <&pinctrl_eqos>;
