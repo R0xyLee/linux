@@ -61,6 +61,10 @@ properties:
     description:
       Description of a coresight device.
 
+  post-init-providers:
+    $ref: /schemas/post-init-providers.yaml#/properties/post-init-providers
+    description: Devices connected to the input ports that need not probe first.
+
   in-ports:
     $ref: /schemas/graph.yaml#/properties/ports
 

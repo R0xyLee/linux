@@ -55,6 +55,11 @@ patternProperties:
       nvmem-cell-names:
         const: soc_unique_id
 
+      post-init-providers:
+        $ref: /schemas/post-init-providers.yaml#/properties/post-init-providers
+        maxItems: 1
+        description: The SoC Unique ID cell, if not needed to initialize the SoC bus.
+
     required:
       - compatible
       - nvmem-cells
