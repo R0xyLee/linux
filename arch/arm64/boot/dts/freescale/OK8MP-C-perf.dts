@@ -2,6 +2,10 @@
 
 #include "OK8MP-C.dts"
 
+/ {
+	model = "Forlinx OK8MPlus-C board (perf profile)";
+};
+
 /* The CPU profiling image does not use the multimedia accelerators. */
 &dewarp {
 	status = "disabled";
