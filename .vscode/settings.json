@@ -118,6 +118,10 @@
 		"arch/arm64/boot/dts/{nvidia,qcom}": true,
 		"arch/arm64/boot/dts/{realtek,renesas,rockchip,socionext,sophgo,sprd,st,synaptics,tesla,ti,toshiba}": true,
 		"arch/arm64/boot/dts/xilinx": true,
+		// Keep the OK8MP-C and perf device trees and their local includes.
+		"arch/arm64/boot/dts/freescale/{.*,Makefile,fsl-*,mba*,qoriq-*,s32*,tqm*}": true,
+		"arch/arm64/boot/dts/freescale/{imx-*,imx8[!m]*,imx8m[!p]*,imx9*}": true,
+		"arch/arm64/boot/dts/freescale/imx8mp-*.dts*": true,
 
 		// Platform directories in shared subsystems
 		"drivers/soc/{amlogic,apple,aspeed,atmel,bcm,canaan,cirrus,dove,fujitsu,gemini,hisilicon,ixp4xx,lantiq}": true,
@@ -261,6 +265,8 @@
 
 		"tools": true,
 		"scripts": true,
+		"rust": true,
+		"LICENSES": true,
 		"samples": true
 	},
 
@@ -324,6 +330,10 @@
 		"arch/arm64/boot/dts/{nvidia,qcom}": true,
 		"arch/arm64/boot/dts/{realtek,renesas,rockchip,socionext,sophgo,sprd,st,synaptics,tesla,ti,toshiba}": true,
 		"arch/arm64/boot/dts/xilinx": true,
+		// Keep the OK8MP-C and perf device trees and their local includes.
+		"arch/arm64/boot/dts/freescale/{.*,Makefile,fsl-*,mba*,qoriq-*,s32*,tqm*}": true,
+		"arch/arm64/boot/dts/freescale/{imx-*,imx8[!m]*,imx8m[!p]*,imx9*}": true,
+		"arch/arm64/boot/dts/freescale/imx8mp-*.dts*": true,
 
 		// Platform directories in shared subsystems
 		"drivers/soc/{amlogic,apple,aspeed,atmel,bcm,canaan,cirrus,dove,fujitsu,gemini,hisilicon,ixp4xx,lantiq}": true,
@@ -467,6 +477,8 @@
 
 		"tools": true,
 		"scripts": true,
+		"rust": true,
+		"LICENSES": true,
 		"samples": true
 	}
 }
