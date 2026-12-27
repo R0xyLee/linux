@@ -71,6 +71,16 @@
 			reg = <0 0x80000000 0 0x1000000>;
 			no-map;
 		};
+
+		linux_cma {
+			compatible = "shared-dma-pool";
+			reusable;
+			alignment = <0x0 0x100000>;
+			size = <0x0 0x02000000>;
+			/* Keep the pool reachable by 32-bit DMA masters. */
+			alloc-ranges = <0x0 0x40000000 0x0 0xc0000000>;
+			linux,cma-default;
+		};
 	};
 
 	remoteproc {
